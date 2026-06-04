@@ -6,6 +6,7 @@ import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
+  const doubleCount = count * 2
 
   return (
     <>
@@ -26,7 +27,7 @@ function App() {
           className="counter"
           onClick={() => setCount((count) => count + 1)}
         >
-          Count is {count}
+          Count is {count} and double count is {doubleCount}
         </button>
       </section>
 
